@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luis Santos — Gameplay Software Developer</title>
+  <meta name="description" content="Luis Santos is a gameplay software developer in El Paso, Texas: Unreal Engine 5 gameplay systems, automated tests and build pipelines, plus six jam games on itch.io.">
+  <meta name="author" content="Luis Santos">
+  <meta name="theme-color" content="#0a0d13">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+  <!-- Social cards. After deploying, point og:image / twitter:image at the full URL, e.g. https://your-site.vercel.app/assets/img/og-image.png -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Luis Santos — Portfolio">
+  <meta property="og:title" content="Luis Santos — Gameplay Software Developer">
+  <meta property="og:description" content="Gameplay systems in Unreal Engine 5, automated tests and CI/CD pipelines — plus six jam games on itch.io.">
+  <meta property="og:image" content="/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Luis Santos — Gameplay Software Developer">
+  <meta name="twitter:description" content="Gameplay systems in Unreal Engine 5, automated tests and CI/CD pipelines — plus six jam games on itch.io.">
+  <meta name="twitter:image" content="/assets/img/og-image.png">
+
+  <link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Luis Santos",
+    "jobTitle": "Gameplay Software Developer",
+    "email": "mailto:lasantos.personal@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "El Paso", "addressRegion": "TX", "addressCountry": "US" },
+    "worksFor": { "@type": "Organization", "name": "DaZooKrew Game Studios" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Texas at El Paso" },
+    "knowsAbout": ["Unreal Engine 5", "C++", "Gameplay Programming", "Perforce", "Epic Games Horde", "CI/CD", "Python"],
+    "sameAs": ["https://appletruffle.itch.io/", "https://www.linkedin.com/in/ls-sw/"]
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icon sprite -->
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6 0h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.76V21h-4v-5.6c0-1.34-.03-3.07-1.9-3.07-1.9 0-2.2 1.46-2.2 2.97V21H9V9Z"/></symbol>
+    <symbol id="i-gamepad" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="6"/><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+    <symbol id="i-images" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="10" y="10" width="4" height="4"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>
+    <symbol id="i-git" viewBox="0 0 24 24"><circle cx="6" cy="18" r="3"/><circle cx="18" cy="6" r="3"/><path d="M6 3v12M18 9a9 9 0 0 1-9 9"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+  </svg>
+
+  <!-- ======================================================================
+       Header
+       ====================================================================== -->
+  <header class="site-header" id="top">
+    <div class="wrap nav-bar">
+      <a class="brand" href="#top" aria-label="Luis Santos — back to top">
+        <span class="brand-mark" aria-hidden="true">&gt;_</span>
+        <span>Luis Santos</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+
+      <nav class="nav-menu" id="primary-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#games">Games</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Toolkit</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="btn btn--ghost btn--sm nav-resume-mobile" href="/assets/Luis_Santos_Resume.pdf" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> Résumé
+          </a>
+          <a class="btn btn--primary btn--sm nav-resume-desktop" href="/assets/Luis_Santos_Resume.pdf" target="_blank" rel="noopener">
+            Résumé <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ====================================================================
+         Hero
+         ==================================================================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">El Paso, Texas · Open to gameplay, tools &amp; engine roles</p>
+            <h1 class="hero-title" id="hero-title">Luis Santos<span class="accent">.</span></h1>
+            <p class="hero-headline">I build the mechanics players feel — and the tests, tools and pipelines that keep them shipping.</p>
+            <p class="hero-lead">Gameplay software developer with 8+ years of C++. I implement gameplay systems in Unreal Engine 5 at DaZooKrew Game Studios, and own the infrastructure that proves they still work: self-hosted Perforce, Epic Horde CI/CD, and automated functional tests.</p>
+
+            <div class="hero-cta">
+              <a class="btn btn--primary" href="#games">
+                View my games <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="#contact">
+                Get in touch <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+              </a>
+            </div>
+
+            <div class="hero-socials">
+              <a class="social-link" href="https://appletruffle.itch.io/" target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="#i-gamepad"/></svg> appletruffle.itch.io
+              </a>
+              <a class="social-link" href="https://www.linkedin.com/in/ls-sw/" target="_blank" rel="noopener">
+                <svg class="icon icon--fill" aria-hidden="true"><use href="#i-linkedin"/></svg> LinkedIn
+              </a>
+              <a class="social-link" href="mailto:lasantos.personal@gmail.com">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> lasantos.personal@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <aside class="now-card reveal" aria-label="Current role and focus" style="--reveal-delay: 120ms">
+            <div class="now-bar" aria-hidden="true">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="tag">~/now — luis.santos</span>
+            </div>
+            <div class="now-body">
+              <p class="now-status"><span class="pulse" aria-hidden="true"></span> Currently building</p>
+              <dl class="now-list">
+                <div>
+                  <dt>Role</dt>
+                  <dd>Gameplay Software Developer<span>DaZooKrew Game Studios · since Aug 2024</span></dd>
+                </div>
+                <div>
+                  <dt>Focus</dt>
+                  <dd>Gameplay systems in UE5<span>From the design document to a playable build</span></dd>
+                </div>
+                <div>
+                  <dt>Pipeline</dt>
+                  <dd>Perforce + Epic Horde<span>Self-hosted CI/CD and automated UAT tests</span></dd>
+                </div>
+                <div>
+                  <dt>Before</dt>
+                  <dd>Lockheed Martin Aeronautics<span>Six years of C++ simulation &amp; tooling</span></dd>
+                </div>
+              </dl>
+            </div>
+          </aside>
+        </div>
+
+        <dl class="stats reveal" aria-label="At a glance">
+          <div class="stat">
+            <dt class="stat-label">Years writing C++</dt>
+            <dd class="stat-value">8<em>+</em></dd>
+          </div>
+          <div class="stat">
+            <dt class="stat-label">Jam games on itch.io</dt>
+            <dd class="stat-value"><em>6</em></dd>
+          </div>
+          <div class="stat">
+            <dt class="stat-label">Gameplay systems &amp; automation tests</dt>
+            <dd class="stat-value">UE<em>5</em></dd>
+          </div>
+          <div class="stat">
+            <dt class="stat-label">Perforce · Epic Horde · UAT</dt>
+            <dd class="stat-value">CI<em>/</em>CD</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Games
+         ==================================================================== -->
+    <section class="section" id="games" aria-labelledby="games-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Games</p>
+            <h2 id="games-title">Six jam games, all playable on itch.io</h2>
+          </div>
+          <p class="lead">Every one built to a theme on a deadline — rhythm, horror, platformer, shooter. Grab a Windows build from itch.io and play.</p>
+        </div>
+
+        <div class="games-grid">
+
+          <!-- MovieMadness -->
+          <article class="game-card reveal">
+            <div class="game-media">
+              <img src="/assets/img/games/movie-madness.webp" width="1300" height="554" loading="lazy" decoding="async"
+                   alt="A dark cinema lobby seen from behind the concession counter, with popcorn, hot dogs and sodas in the foreground.">
+              <span class="game-jam">Horror Game Jam</span>
+            </div>
+            <div class="game-body">
+              <p class="game-meta">First-person horror · DZK team</p>
+              <h3 class="game-title">MovieMadness</h3>
+              <p class="game-desc">You work the counter of an indie cinema: serve customers, pick up after them, and try to ignore that something is off in the theatre — and it isn't just the bad reception.</p>
+              <ul class="game-tags" aria-label="Tags">
+                <li class="chip">First-person</li>
+                <li class="chip">Horror</li>
+                <li class="chip">Jam</li>
+              </ul>
+              <div class="game-foot">
+                <span class="game-role">Programming · with my brothers</span>
+                <a class="link-arrow" href="https://appletruffle.itch.io/horrorgamejamdzk" target="_blank" rel="noopener">
+                  Play on itch.io <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Fire Performer -->
+          <article class="game-card reveal" style="--reveal-delay: 80ms">
+            <div class="game-media">
+              <img src="/assets/img/games/fire-performer.webp" width="1600" height="875" loading="lazy" decoding="async"
+                   alt="A character on a tiled floor in Unreal Engine 5 with a rhythm beat circle, score counter and progress bar on screen.">
+              <span class="game-jam">Secret Santa Jam 2024</span>
+            </div>
+            <div class="game-body">
+              <p class="game-meta">Rhythm · Unreal Engine 5 · FMOD</p>
+              <h3 class="game-title">Fire Performer</h3>
+              <p class="game-desc">A rhythm game that follows a fire performer through a song: click the beat circles as they light up and see how far you can get. Built in Unreal Engine 5 with FMOD Studio.</p>
+              <ul class="game-tags" aria-label="Tags">
+                <li class="chip">Rhythm</li>
+                <li class="chip">Unreal Engine 5</li>
+                <li class="chip">FMOD</li>
+              </ul>
+              <div class="game-foot">
+                <span class="game-role">Programming &amp; design · solo</span>
+                <a class="link-arrow" href="https://appletruffle.itch.io/fire-performer" target="_blank" rel="noopener">
+                  Play on itch.io <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Kawaii Shoot Em Up (with screenshot gallery) -->
+          <article class="game-card reveal" style="--reveal-delay: 160ms">
+            <div class="game-media">
+              <img src="/assets/img/games/kawaii-shoot-em-up.webp" width="1280" height="720" loading="lazy" decoding="async"
+                   alt="Two low-poly dog characters — one in a blue hoodie, one in a white polka-dot dress — standing in a sunny low-poly street.">
+              <button class="media-btn" type="button" aria-label="View 3 screenshots of Kawaii Shoot Em Up"
+                      data-gallery-title="Kawaii Shoot Em Up"
+                      data-gallery='[{"src":"/assets/img/games/kawaii-shoot-em-up.webp","alt":"Two low-poly dog characters in a sunny low-poly street."},{"src":"/assets/img/shots/kawaii-shot-01.webp","alt":"Two low-poly dog characters in a grey blockout arena: one on the left, the other firing a red spiked ring, with a crosshair and counters on screen."},{"src":"/assets/img/shots/kawaii-shot-02.webp","alt":"A dog character standing inside a red spiked projectile ring in the blockout arena, low-poly pine trees behind."}]'>
+                <span class="media-badge"><svg class="icon" aria-hidden="true"><use href="#i-images"/></svg> 3 screenshots</span>
+              </button>
+              <span class="game-jam">My First Game Jam 2023</span>
+            </div>
+            <div class="game-body">
+              <p class="game-meta">On-rails shooter · Unreal Engine 5</p>
+              <h3 class="game-title">Kawaii Shoot Em Up</h3>
+              <p class="game-desc">An on-rails arcade shooter prototype: clear every enemy in a zone before moving to the next, land three hits to knock one out, and tap space to pop up and fire before ducking back into cover.</p>
+              <ul class="game-tags" aria-label="Tags">
+                <li class="chip">Arcade</li>
+                <li class="chip">On-rails shooter</li>
+                <li class="chip">Unreal Engine 5</li>
+              </ul>
+              <div class="game-foot">
+                <span class="game-role">My first game jam · solo</span>
+                <a class="link-arrow" href="https://appletruffle.itch.io/kawaii-shoot-em-up" target="_blank" rel="noopener">
+                  Play on itch.io <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Wan Wan Magical Girl -->
+          <article class="game-card reveal">
+            <div class="game-media">
+              <img src="/assets/img/games/wan-wan-magical-girl.svg" width="1600" height="900" loading="lazy" decoding="async"
+                   alt="Illustration: a dog in a magical girl bow sitting on a hill under a crescent moon, a wand trail of stars arcing across the night sky.">
+              <span class="game-jam">Magical Girl Game Jam #14</span>
+            </div>
+            <div class="game-body">
+              <p class="game-meta">Platformer</p>
+              <h3 class="game-title">Wan Wan Magical Girl</h3>
+              <p class="game-desc">Kagome hugs a stray dog and becomes a magical girl with the powers of a dog spirit. Turns out the dog was an escaped spirit being chased by the Cat — set the other spirit dogs free and bring balance back to the world.</p>
+              <ul class="game-tags" aria-label="Tags">
+                <li class="chip">Platformer</li>
+                <li class="chip">Dogs</li>
+                <li class="chip">Magical girl</li>
+              </ul>
+              <div class="game-foot">
+                <span class="game-role">Magical Girl Game Jam #14 · solo</span>
+                <a class="link-arrow" href="https://appletruffle.itch.io/wan-wan-magical-girl" target="_blank" rel="noopener">
+                  Play on itch.io <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Wave Defender -->
+          <article class="game-card reveal" style="--reveal-delay: 80ms">
+            <div class="game-media">
+              <img src="/assets/img/games/wave-defender.svg" width="1600" height="900" loading="lazy" decoding="async"
+                   alt="Illustration: a turret firing up at descending enemy ships above a neon perspective grid, with expanding wave rings around a crosshair.">
+              <span class="game-jam">Game Off 2025</span>
+            </div>
+            <div class="game-body">
+              <p class="game-meta">Endless arcade shooter</p>
+              <h3 class="game-title">Wave Defender</h3>
+              <p class="game-desc">An endless tower shooter: press space to fire projectiles at the minions coming in waves, and keep shooting until the end of time.</p>
+              <ul class="game-tags" aria-label="Tags">
+                <li class="chip">Arcade</li>
+                <li class="chip">Endless</li>
+                <li class="chip">Shooter</li>
+              </ul>
+              <div class="game-foot">
+                <span class="game-role">Game Off 2025 · solo</span>
+                <a class="link-arrow" href="https://appletruffle.itch.io/wave-defender" target="_blank" rel="noopener">
+                  Play on itch.io <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Abandoned Island -->
+          <article class="game-card reveal" style="--reveal-delay: 160ms">
+            <div class="game-media">
+              <img src="/assets/img/games/abandoned-island.svg" width="1600" height="900" loading="lazy" decoding="async"
+                   alt="Illustration: a misty island at night with a crooked cabin, one lit window and the moon reflected on the sea.">
+              <span class="game-jam">Brackeys Game Jam 2026.1</span>
+            </div>
+            <div class="game-body">
+              <p class="game-meta">Horror adventure · two-person team</p>
+              <h3 class="game-title">Abandoned Island</h3>
+              <p class="game-desc">A small horror game made by two developers for Brackeys Game Jam, on the theme “Strange Places” — one programmer, one artist, and the main level assembled from a library of ready-made assets.</p>
+              <ul class="game-tags" aria-label="Tags">
+                <li class="chip">Horror</li>
+                <li class="chip">Adventure</li>
+                <li class="chip">Jam</li>
+              </ul>
+              <div class="game-foot">
+                <span class="game-role">Programming · art by Jose Santos</span>
+                <a class="link-arrow" href="https://appletruffle.itch.io/abandoned-island" target="_blank" rel="noopener">
+                  Play on itch.io <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="games-note reveal">
+          <span>All six are free Windows builds over on itch.io — no launcher needed.</span>
+          <a class="link-arrow" href="https://appletruffle.itch.io/" target="_blank" rel="noopener">
+            Everything on appletruffle.itch.io <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Selected work
+         ==================================================================== -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Selected work</p>
+            <h2 id="work-title">Beyond the jam games</h2>
+          </div>
+          <p class="lead">The day job is the other half of the craft: gameplay systems, and the build, test and tooling infrastructure around them.</p>
+        </div>
+
+        <div class="work-list">
+
+          <!-- DaZooKrew -->
+          <article class="work-card reveal">
+            <div class="work-visual">
+              <svg viewBox="0 0 440 340" role="img" aria-label="Diagram: Perforce feeds Epic Games Horde CI/CD, which runs the build and UAT functional tests against the gameplay build; a failure loops back to Horde.">
+                <defs>
+                  <marker id="pipe-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                    <path d="M0 0 10 5 0 10z" fill="#8fa0b6"/>
+                  </marker>
+                  <marker id="pipe-arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                    <path d="M0 0 10 5 0 10z" fill="#ffb02e"/>
+                  </marker>
+                </defs>
+
+                <!-- nodes -->
+                <g>
+                  <rect x="50" y="14" width="300" height="56" rx="11" fill="#111826" stroke="#2c3a4e" stroke-width="1.5"/>
+                  <circle cx="78" cy="42" r="5" fill="#6fe3e1"/>
+                  <text class="diagram-label" x="96" y="38">PERFORCE</text>
+                  <text class="diagram-sub" x="96" y="54">self-hosted depot · single source of truth</text>
+
+                  <rect x="50" y="98" width="300" height="56" rx="11" fill="#111826" stroke="#2c3a4e" stroke-width="1.5"/>
+                  <circle cx="78" cy="126" r="5" fill="#6fe3e1"/>
+                  <text class="diagram-label" x="96" y="122">EPIC GAMES HORDE</text>
+                  <text class="diagram-sub" x="96" y="138">CI/CD jobs on versioned source</text>
+
+                  <rect x="50" y="182" width="300" height="56" rx="11" fill="#1a1710" stroke="#ffb02e" stroke-width="1.5"/>
+                  <circle cx="78" cy="210" r="5" fill="#ffb02e"/>
+                  <text class="diagram-label" x="96" y="206" fill="#ffe3ad">BUILD + UAT TESTS</text>
+                  <text class="diagram-sub" x="96" y="222">automated functional tests gate the build</text>
+
+                  <rect x="50" y="266" width="300" height="56" rx="11" fill="#111826" stroke="#2c3a4e" stroke-width="1.5"/>
+                  <circle cx="78" cy="294" r="5" fill="#6fe3e1"/>
+                  <text class="diagram-label" x="96" y="290">GAMEPLAY BUILD</text>
+                  <text class="diagram-sub" x="96" y="306">Unreal Engine 5 · C++ gameplay systems</text>
+                </g>
+
+                <!-- flow -->
+                <g fill="none" stroke="#8fa0b6" stroke-width="1.6">
+                  <path d="M200 70V96" marker-end="url(#pipe-arrow)"/>
+                  <path d="M200 154V180" marker-end="url(#pipe-arrow)"/>
+                  <path d="M200 238V264" marker-end="url(#pipe-arrow)"/>
+                </g>
+                <!-- failure loop -->
+                <g fill="none" stroke="#ffb02e" stroke-width="1.6" stroke-dasharray="4 4">
+                  <path d="M350 210H396V126H352" marker-end="url(#pipe-arrow-amber)"/>
+                </g>
+                <text class="diagram-sub" x="404" y="170" fill="#ffb02e" transform="rotate(90 404 170)" text-anchor="middle" style="letter-spacing:.14em">ON FAILURE</text>
+              </svg>
+            </div>
+            <div class="work-content">
+              <p class="eyebrow">DaZooKrew Game Studios · 2024 – Present</p>
+              <h3>Unreal Engine 5 gameplay &amp; studio pipeline</h3>
+              <p>At a small studio, the gameplay code and the pipeline that ships it are the same job. I implement gameplay systems from the design document — and own the source control, CI/CD and tests that prove each change still works.</p>
+              <ul class="work-points">
+                <li>Gameplay systems in Unreal Engine 5, built from game-design-document requirements.</li>
+                <li>Automated functional tests on Unreal's Automation Tool (UAT) that exercise gameplay systems on every build.</li>
+                <li>A self-hosted Perforce server wired into Epic Games Horde for CI/CD build and test jobs.</li>
+                <li>Ownership of the studio's version control, build automation and test tooling.</li>
+              </ul>
+              <ul class="work-tags" aria-label="Tech">
+                <li class="chip chip--accent">Unreal Engine 5</li>
+                <li class="chip">C++</li>
+                <li class="chip">Perforce</li>
+                <li class="chip">Epic Games Horde</li>
+                <li class="chip">UAT</li>
+                <li class="chip">CI/CD</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Lockheed Martin -->
+          <article class="work-card reveal">
+            <div class="work-visual">
+              <svg viewBox="0 0 440 340" role="img" aria-label="Diagram: a vehicle simulator talks to a Qt6 operator app over UDP; both feed a Python pandas analysis and an OpenGL pilot UI, all built with CMake and tested with GoogleTest.">
+                <defs>
+                  <marker id="sim-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                    <path d="M0 0 10 5 0 10z" fill="#8fa0b6"/>
+                  </marker>
+                </defs>
+
+                <!-- row 1 -->
+                <rect x="14" y="30" width="172" height="68" rx="11" fill="#111826" stroke="#2c3a4e" stroke-width="1.5"/>
+                <circle cx="36" cy="52" r="5" fill="#ffb02e"/>
+                <text class="diagram-label" x="50" y="56">VEHICLE</text>
+                <text class="diagram-label" x="50" y="70">SIMULATOR</text>
+                <text class="diagram-sub" x="50" y="86">C++ · high fidelity</text>
+
+                <rect x="254" y="30" width="172" height="68" rx="11" fill="#111826" stroke="#2c3a4e" stroke-width="1.5"/>
+                <circle cx="276" cy="52" r="5" fill="#ffb02e"/>
+                <text class="diagram-label" x="290" y="56">QT6 OPERATOR</text>
+                <text class="diagram-label" x="290" y="70">APP</text>
+                <text class="diagram-sub" x="290" y="86">C++ desktop tool</text>
+
+                <!-- udp link -->
+                <g fill="none" stroke="#8fa0b6" stroke-width="1.6">
+                  <path d="M192 54H246" marker-end="url(#sim-arrow)"/>
+                  <path d="M248 76H194" marker-end="url(#sim-arrow)"/>
+                </g>
+                <text class="diagram-sub" x="220" y="44" text-anchor="middle" fill="#ffb02e" style="letter-spacing:.12em">UDP</text>
+
+                <!-- row 2 -->
+                <rect x="14" y="146" width="172" height="58" rx="11" fill="#111826" stroke="#2c3a4e" stroke-width="1.5"/>
+                <circle cx="36" cy="166" r="5" fill="#6fe3e1"/>
+                <text class="diagram-label" x="50" y="170">PYTHON + PANDAS</text>
+                <text class="diagram-sub" x="50" y="186">debug data analysis</text>
+
+                <rect x="254" y="146" width="172" height="58" rx="11" fill="#111826" stroke="#2c3a4e" stroke-width="1.5"/>
+                <circle cx="276" cy="166" r="5" fill="#6fe3e1"/>
+                <text class="diagram-label" x="290" y="170">OPENGL PILOT UI</text>
+                <text class="diagram-sub" x="290" y="186">built from debrief feedback</text>
+
+                <g fill="none" stroke="#8fa0b6" stroke-width="1.6">
+                  <path d="M100 100V144" marker-end="url(#sim-arrow)"/>
+                  <path d="M340 100V144" marker-end="url(#sim-arrow)"/>
+                </g>
+
+                <!-- row 3 -->
+                <rect x="14" y="252" width="412" height="60" rx="11" fill="#1a1710" stroke="#ffb02e" stroke-width="1.5"/>
+                <circle cx="38" cy="282" r="5" fill="#ffb02e"/>
+                <text class="diagram-label" x="54" y="278" fill="#ffe3ad">CMAKE · MAKE · GOOGLETEST</text>
+                <text class="diagram-sub" x="54" y="294">build automation · unit tests written in a TDD loop</text>
+
+                <g fill="none" stroke="#55677e" stroke-width="1.4" stroke-dasharray="4 4">
+                  <path d="M100 206V250"/>
+                  <path d="M340 206V250"/>
+                </g>
+              </svg>
+            </div>
+            <div class="work-content">
+              <p class="eyebrow">Lockheed Martin Aeronautics · 2019 – 2024</p>
+              <h3>Vehicle simulator tooling</h3>
+              <p>Six years writing C++ for a high-fidelity vehicle simulation: the operator tooling, networking, scripting and build system around it — where a wrong number is a wrong answer, not a visual glitch.</p>
+              <ul class="work-points">
+                <li>A C++/Qt6 desktop application driving the vehicle simulator, with OpenGL UI features built from pilot feedback.</li>
+                <li>UDP networking between simulator and operator app, plus a custom C++ scripting system that runs legacy scripts inside a new framework.</li>
+                <li>CMake builds, Python and Make automation, and GoogleTest unit suites written in a test-driven loop.</li>
+                <li>Python + pandas tooling for simulation debug data and lab hardware, and legacy C++ MFC apps restored by removing broken dependencies.</li>
+              </ul>
+              <ul class="work-tags" aria-label="Tech">
+                <li class="chip chip--accent">C++17</li>
+                <li class="chip">Qt6</li>
+                <li class="chip">OpenGL</li>
+                <li class="chip">UDP</li>
+                <li class="chip">CMake</li>
+                <li class="chip">Python</li>
+                <li class="chip">pandas</li>
+                <li class="chip">GoogleTest</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Experience
+         ==================================================================== -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Experience</p>
+            <h2 id="experience-title">Where I've worked</h2>
+          </div>
+          <p class="lead">Gameplay and infrastructure at a studio; six years of simulation software before that.</p>
+        </div>
+
+        <ol class="timeline">
+          <li class="role reveal">
+            <p class="role-when">Aug 2024 – Present<span>El Paso, TX</span></p>
+            <div>
+              <div class="role-head">
+                <h3 class="role-title">Gameplay Software Developer</h3>
+                <span class="role-org">DaZooKrew Game Studios</span>
+              </div>
+              <ul class="role-points">
+                <li>Design and implement <strong>gameplay systems in Unreal Engine 5</strong> from game-design-document requirements.</li>
+                <li>Automate functional tests for gameplay systems with Unreal's <strong>Automation Tool (UAT)</strong>, so regressions surface as failing tests instead of playtest bug reports.</li>
+                <li>Run a <strong>self-hosted Perforce server</strong> integrated with <strong>Epic Games Horde</strong> for CI/CD build and test jobs.</li>
+                <li>Own the studio's development infrastructure: version control, build automation, and test tooling.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="role reveal">
+            <p class="role-when">May 2019 – Aug 2024<span>Fort Worth, TX</span></p>
+            <div>
+              <div class="role-head">
+                <h3 class="role-title">Software Engineer</h3>
+                <span class="role-org">Lockheed Martin Aeronautics</span>
+              </div>
+              <ul class="role-points">
+                <li>Designed and implemented high-fidelity simulation software in <strong>C++, Bash and Python</strong>.</li>
+                <li>Built a <strong>C++/Qt6 desktop application</strong> that interfaces with a vehicle simulator, adding <strong>OpenGL</strong> UI features from pilot feedback.</li>
+                <li>Implemented <strong>UDP network communication</strong> between the vehicle simulator and the desktop application.</li>
+                <li>Wrote a custom C++ scripting system that parses legacy scripts and integrates them into a new framework.</li>
+                <li>Structured <strong>CMake</strong> builds for the desktop app and automated simulation builds with Python and Make.</li>
+                <li>Practised test-driven development, building unit test suites with <strong>GoogleTest</strong>.</li>
+                <li>Diagnosed and removed broken dependencies in legacy C++ MFC applications, restoring full functionality.</li>
+                <li>Built Python tooling with <strong>pandas</strong> to analyse simulation debug data and control lab simulation hardware.</li>
+                <li>Mentored engineers on C++ fundamentals, project structure and Visual Studio workflows.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="role reveal">
+            <p class="role-when">Jul 2018 – May 2019<span>Fort Worth, TX</span></p>
+            <div>
+              <div class="role-head">
+                <h3 class="role-title">Associate Systems Engineer</h3>
+                <span class="role-org">Lockheed Martin Aeronautics</span>
+              </div>
+              <ul class="role-points">
+                <li>Authored architecture and system design documentation for a previously undocumented system.</li>
+                <li>Automated design-document conversion in Python, <strong>reducing manual effort by 80%</strong>.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+
+        <div class="edu-card reveal">
+          <div>
+            <p class="eyebrow">Education</p>
+            <h3>BSc Electrical and Computer Engineering</h3>
+            <p>University of Texas at El Paso (UTEP)</p>
+          </div>
+          <span class="edu-meta">Class of 2018</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Toolkit
+         ==================================================================== -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Toolkit</p>
+            <h2 id="skills-title">What I work with</h2>
+          </div>
+          <p class="lead">The tools I reach for day to day — from gameplay code to the build that ships it.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h3 class="skill-title"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg> Languages</h3>
+            <ul class="skill-items">
+              <li class="chip">C++ (11 / 17 / 20)</li>
+              <li class="chip">Python</li>
+              <li class="chip">Bash</li>
+              <li class="chip">SQL</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal" style="--reveal-delay: 60ms">
+            <h3 class="skill-title"><svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg> Game engines</h3>
+            <ul class="skill-items">
+              <li class="chip">Unreal Engine 5</li>
+              <li class="chip">UAT automation</li>
+              <li class="chip">Epic Games Horde</li>
+              <li class="chip">CI/CD</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal" style="--reveal-delay: 120ms">
+            <h3 class="skill-title"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg> Libraries &amp; APIs</h3>
+            <ul class="skill-items">
+              <li class="chip">Qt6</li>
+              <li class="chip">OpenGL</li>
+              <li class="chip">UDP sockets</li>
+              <li class="chip">pandas</li>
+              <li class="chip">Matplotlib</li>
+              <li class="chip">GoogleTest</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal" style="--reveal-delay: 60ms">
+            <h3 class="skill-title"><svg class="icon" aria-hidden="true"><use href="#i-git"/></svg> Build &amp; version control</h3>
+            <ul class="skill-items">
+              <li class="chip">CMake</li>
+              <li class="chip">Make</li>
+              <li class="chip">Git</li>
+              <li class="chip">Perforce</li>
+              <li class="chip">GitLab</li>
+              <li class="chip">Bitbucket</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal" style="--reveal-delay: 120ms">
+            <h3 class="skill-title"><svg class="icon" aria-hidden="true"><use href="#i-wrench"/></svg> Tools &amp; platforms</h3>
+            <ul class="skill-items">
+              <li class="chip">Visual Studio</li>
+              <li class="chip">gdb</li>
+              <li class="chip">Windows</li>
+              <li class="chip">Linux</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         About
+         ==================================================================== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">About</p>
+            <h2 id="about-title">The plumbing behind the gameplay</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-prose reveal">
+            <p class="pull">I'm a gameplay programmer who likes the parts of a game nobody sees: the editor tool, the build pipeline, the test that fails on a Tuesday instead of in someone's playtest.</p>
+            <p>I started in simulation. Six years at Lockheed Martin Aeronautics writing C++ for a high-fidelity vehicle simulator taught me what “wrong” costs when the number actually matters — and how to make software trustworthy enough that people can base decisions on it. That habit carried straight into games: <strong>Unreal Engine 5 gameplay systems</strong>, and the build and test infrastructure that keeps them honest.</p>
+            <p>Today I'm the gameplay software developer at DaZooKrew Game Studios — implementing mechanics from the design document, and running the studio's self-hosted Perforce, Epic Horde CI/CD and automated functional tests. Outside the studio I build small games for jams and publish them on itch.io; finishing something small is the fastest way to learn what actually ships.</p>
+            <p>I'm looking for <strong>gameplay, tools or engine programming</strong> roles where C++ and Unreal Engine 5 are the daily tools. And if you're building a game and need the systems underneath it, my inbox is open — I like working on other people's visions.</p>
+          </div>
+
+          <aside class="facts-card reveal" aria-label="Quick facts" style="--reveal-delay: 100ms">
+            <h3>Quick facts</h3>
+            <dl class="facts-list">
+              <div>
+                <dt>Based in</dt>
+                <dd>El Paso, Texas</dd>
+              </div>
+              <div>
+                <dt>Focus</dt>
+                <dd>Gameplay systems · tools · build &amp; test infrastructure</dd>
+              </div>
+              <div>
+                <dt>Education</dt>
+                <dd>BSc Electrical &amp; Computer Engineering, UTEP</dd>
+              </div>
+              <div>
+                <dt>On itch.io</dt>
+                <dd>Six jam games, all playable</dd>
+              </div>
+              <div>
+                <dt>Open to</dt>
+                <dd>Gameplay, tools and engine programming roles</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Contact
+         ==================================================================== -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact-panel reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let's build something worth playing.</h2>
+          <p>Open to gameplay, tools and engine programming roles — and always glad to hear about someone else's vision for a game. Email is the fastest way to reach me.</p>
+
+          <div class="contact-actions">
+            <a class="btn btn--primary" href="mailto:lasantos.personal@gmail.com">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> Email me
+            </a>
+            <button class="btn btn--ghost" type="button" id="copy-email" data-email="lasantos.personal@gmail.com">
+              <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg> <span>Copy email address</span>
+            </button>
+            <a class="btn btn--ghost" href="/assets/Luis_Santos_Resume.pdf" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> Résumé (PDF)
+            </a>
+          </div>
+
+          <div class="contact-links">
+            <a class="link-arrow" href="mailto:lasantos.personal@gmail.com">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> lasantos.personal@gmail.com
+            </a>
+            <a class="link-arrow" href="https://www.linkedin.com/in/ls-sw/" target="_blank" rel="noopener">
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#i-linkedin"/></svg> linkedin.com/in/ls-sw
+            </a>
+            <a class="link-arrow" href="https://appletruffle.itch.io/" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-gamepad"/></svg> appletruffle.itch.io
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>© <span id="year">2026</span> Luis Santos · El Paso, Texas</p>
+    <p>Static site, no trackers — hosted on Vercel.</p>
+    <a class="link-arrow" href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden>
+    <div class="lightbox-figure">
+      <button class="lightbox-close" type="button" aria-label="Close screenshot viewer">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+      <button class="lightbox-nav lightbox-prev" type="button" aria-label="Previous screenshot">
+        <svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg>
+      </button>
+      <img id="lightbox-img" alt="">
+      <button class="lightbox-nav lightbox-next" type="button" aria-label="Next screenshot">
+        <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg>
+      </button>
+      <div class="lightbox-cap">
+        <span id="lightbox-cap"></span>
+        <span id="lightbox-count" aria-live="polite"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/main.js" defer></script>
+</body>
+</html>

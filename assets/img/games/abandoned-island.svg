@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Illustration: a misty island at night with a crooked cabin, one lit window and the moon reflected on the sea">
+  <defs>
+    <linearGradient id="ai-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#04101a"/>
+      <stop offset=".6" stop-color="#0c2a35"/>
+      <stop offset="1" stop-color="#1d4f58"/>
+    </linearGradient>
+    <linearGradient id="ai-sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#123c47"/>
+      <stop offset="1" stop-color="#04121a"/>
+    </linearGradient>
+    <radialGradient id="ai-moon-glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#dff3ee" stop-opacity=".5"/>
+      <stop offset=".5" stop-color="#9fd8d2" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#9fd8d2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ai-ember" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffb05c" stop-opacity=".9"/>
+      <stop offset=".4" stop-color="#ff8a3d" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ai-fog" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe8e4" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#bfe8e4" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#bfe8e4" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="ai-soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#ai-sky)"/>
+
+  <!-- stars -->
+  <g fill="#e8f7f2">
+    <circle cx="110" cy="80" r="2.5" opacity=".6"/>
+    <circle cx="280" cy="170" r="2" opacity=".45"/>
+    <circle cx="450" cy="90" r="3" opacity=".7"/>
+    <circle cx="640" cy="200" r="2" opacity=".4"/>
+    <circle cx="830" cy="80" r="2.5" opacity=".6"/>
+    <circle cx="1010" cy="150" r="2" opacity=".45"/>
+    <circle cx="1330" cy="90" r="2.5" opacity=".6"/>
+    <circle cx="1490" cy="300" r="2" opacity=".4"/>
+    <circle cx="180" cy="320" r="2" opacity=".4"/>
+    <circle cx="720" cy="330" r="2" opacity=".35"/>
+  </g>
+
+  <!-- moon -->
+  <circle cx="1170" cy="235" r="330" fill="url(#ai-moon-glow)"/>
+  <circle cx="1170" cy="235" r="104" fill="#dff3ee" opacity=".94"/>
+  <circle cx="1136" cy="206" r="18" fill="#b9dcd6" opacity=".55"/>
+  <circle cx="1204" cy="268" r="26" fill="#b9dcd6" opacity=".4"/>
+  <circle cx="1190" cy="190" r="10" fill="#b9dcd6" opacity=".45"/>
+
+  <!-- thin clouds -->
+  <g fill="#bfe8e4" opacity=".14" filter="url(#ai-soft)">
+    <ellipse cx="1000" cy="310" rx="330" ry="26"/>
+    <ellipse cx="520" cy="250" rx="260" ry="20"/>
+    <ellipse cx="1400" cy="400" rx="240" ry="22"/>
+  </g>
+
+  <!-- sea -->
+  <rect x="0" y="520" width="1600" height="380" fill="url(#ai-sea)"/>
+  <line x1="0" y1="520" x2="1600" y2="520" stroke="#9fd8d2" stroke-opacity=".35" stroke-width="2"/>
+
+  <!-- moon reflection -->
+  <g fill="#dff3ee" opacity=".55">
+    <rect x="1090" y="540" width="160" height="7" rx="3.5" opacity=".8"/>
+    <rect x="1106" y="562" width="128" height="6" rx="3" opacity=".65"/>
+    <rect x="1120" y="586" width="100" height="6" rx="3" opacity=".55"/>
+    <rect x="1134" y="614" width="72" height="5" rx="2.5" opacity=".45"/>
+    <rect x="1146" y="646" width="48" height="5" rx="2.5" opacity=".35"/>
+    <rect x="1156" y="684" width="28" height="4" rx="2" opacity=".28"/>
+  </g>
+  <g stroke="#9fd8d2" stroke-opacity=".18" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M90 590 H240"/>
+    <path d="M380 620 H500"/>
+    <path d="M620 570 H760"/>
+    <path d="M1260 600 H1440"/>
+    <path d="M1360 660 H1560"/>
+    <path d="M160 700 H420"/>
+    <path d="M900 720 H1120"/>
+    <path d="M540 780 H860"/>
+    <path d="M1180 800 H1520"/>
+    <path d="M60 840 H330"/>
+  </g>
+
+  <!-- island -->
+  <g>
+    <path d="M210 528 C 300 486 420 452 560 448 C 700 444 860 468 980 500 C 1060 522 1120 528 1180 530 Z" fill="#06161e"/>
+    <path d="M210 528 C 300 490 420 462 560 458 C 700 456 860 478 980 508 C 1060 526 1120 530 1180 532 Z" fill="#0a212b" opacity=".75"/>
+
+    <!-- crooked cabin -->
+    <g fill="#04121a">
+      <path d="M532 462 L536 388 L648 374 L656 458 Z"/>
+      <path d="M520 392 L590 336 L668 378 L660 390 L590 350 L528 398 Z"/>
+      <rect x="620" y="344" width="16" height="42" transform="rotate(8 620 344)"/>
+    </g>
+    <circle cx="574" cy="420" r="46" fill="url(#ai-ember)" opacity=".85"/>
+    <rect x="564" y="408" width="22" height="26" rx="2" fill="#ffb05c"/>
+    <line x1="575" y1="408" x2="575" y2="434" stroke="#04121a" stroke-width="3"/>
+    <line x1="564" y1="421" x2="586" y2="421" stroke="#04121a" stroke-width="3"/>
+    <path d="M648 404 L648 458 L616 460 L616 396 Z" fill="#04121a" opacity=".55"/>
+
+    <!-- dead tree -->
+    <g fill="none" stroke="#04121a" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M430 452 C 428 420 436 398 428 372" stroke-width="11"/>
+      <path d="M430 408 C 446 396 458 388 470 384" stroke-width="7"/>
+      <path d="M431 388 C 418 374 408 368 394 362" stroke-width="7"/>
+      <path d="M452 392 C 458 378 464 370 472 360" stroke-width="5"/>
+      <path d="M414 376 C 408 366 402 358 394 352" stroke-width="4"/>
+    </g>
+
+    <!-- pine silhouettes on the far side -->
+    <g fill="#06161e">
+      <path d="M742 456 L766 380 L790 456 Z"/>
+      <path d="M716 460 L734 404 L752 460 Z"/>
+      <path d="M902 474 L930 392 L958 474 Z"/>
+      <path d="M866 470 L886 416 L906 470 Z"/>
+      <path d="M962 482 L982 428 L1002 482 Z"/>
+    </g>
+  </g>
+
+  <!-- shore fog -->
+  <rect x="0" y="440" width="1600" height="180" fill="url(#ai-fog)" filter="url(#ai-soft)"/>
+
+  <!-- moored rowboat with a lantern -->
+  <g>
+    <ellipse cx="292" cy="744" rx="128" ry="18" fill="#04121a" opacity=".55"/>
+    <path d="M196 712 C 224 742 348 742 388 706 L364 744 C 340 760 244 760 220 744 Z" fill="#04121a"/>
+    <path d="M226 724 C 262 732 322 732 358 722" fill="none" stroke="#2c5a63" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+    <line x1="366" y1="712" x2="366" y2="640" stroke="#04121a" stroke-width="6" stroke-linecap="round"/>
+    <path d="M366 640 L398 648 L366 656 Z" fill="#04121a"/>
+    <circle cx="398" cy="654" r="30" fill="url(#ai-ember)" opacity=".7"/>
+    <circle cx="398" cy="654" r="7" fill="#ffb05c"/>
+  </g>
+  <g stroke="#9fd8d2" stroke-opacity=".22" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M170 772 C 240 782 340 780 410 768"/>
+    <path d="M376 690 C 386 700 396 704 408 702"/>
+  </g>
+
+  <!-- fireflies / embers -->
+  <g fill="#ffd166">
+    <circle cx="504" cy="520" r="4" opacity=".8"/>
+    <circle cx="690" cy="500" r="3" opacity=".6"/>
+    <circle cx="380" cy="560" r="3" opacity=".55"/>
+    <circle cx="860" cy="520" r="3" opacity=".5"/>
+  </g>
+</svg>

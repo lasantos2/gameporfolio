@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Illustration: a dog in a magical girl bow sitting on a hill under a crescent moon, a wand trail of stars arcing across the night sky">
+  <defs>
+    <linearGradient id="ww-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#170d33"/>
+      <stop offset=".55" stop-color="#3a1c66"/>
+      <stop offset="1" stop-color="#7c3f9e"/>
+    </linearGradient>
+    <radialGradient id="ww-moon-glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffe9a8" stop-opacity=".55"/>
+      <stop offset=".45" stop-color="#ffb8dd" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#ffb8dd" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ww-horizon" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ff9fd1" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ff9fd1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ww-hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#231344"/>
+      <stop offset="1" stop-color="#100823"/>
+    </linearGradient>
+    <linearGradient id="ww-wand" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#ff8fc7"/>
+    </linearGradient>
+    <mask id="ww-crescent">
+      <circle cx="1210" cy="250" r="112" fill="#fff"/>
+      <circle cx="1258" cy="220" r="98" fill="#000"/>
+    </mask>
+    <filter id="ww-soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="ww-soft-sm" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#ww-sky)"/>
+  <circle cx="1210" cy="250" r="420" fill="url(#ww-moon-glow)"/>
+  <ellipse cx="800" cy="770" rx="820" ry="260" fill="url(#ww-horizon)"/>
+
+  <!-- stars -->
+  <g fill="#fff4e6">
+    <circle cx="130" cy="120" r="3" opacity=".8"/>
+    <circle cx="300" cy="210" r="2" opacity=".55"/>
+    <circle cx="470" cy="95" r="3.5" opacity=".85"/>
+    <circle cx="640" cy="180" r="2" opacity=".5"/>
+    <circle cx="900" cy="120" r="3" opacity=".7"/>
+    <circle cx="1460" cy="130" r="3" opacity=".75"/>
+    <circle cx="1520" cy="420" r="2" opacity=".5"/>
+    <circle cx="90" cy="420" r="2.5" opacity=".55"/>
+    <circle cx="360" cy="430" r="2" opacity=".45"/>
+    <circle cx="1080" cy="520" r="2" opacity=".45"/>
+    <circle cx="1180" cy="80" r="2" opacity=".6"/>
+    <circle cx="760" cy="60" r="2.5" opacity=".6"/>
+  </g>
+
+  <!-- crescent moon -->
+  <g>
+    <circle cx="1210" cy="250" r="150" fill="none" stroke="#ffe9a8" stroke-opacity=".14" stroke-width="2"/>
+    <circle cx="1210" cy="250" r="112" fill="#fff1c9" mask="url(#ww-crescent)"/>
+  </g>
+
+  <!-- wand sparkle trail -->
+  <path d="M712 470 C 760 360, 860 290, 1010 300 C 1090 306, 1120 286, 1150 268" fill="none" stroke="url(#ww-wand)" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 26"/>
+  <g fill="#ffe9a8">
+    <path d="M1000 292 l7 18 18 7 -18 7 -7 18 -7-18 -18-7 18-7z" opacity=".95"/>
+    <path d="M880 300 l5 13 13 5 -13 5 -5 13 -5-13 -13-5 13-5z" opacity=".8"/>
+    <path d="M1090 300 l6 15 15 6 -15 6 -6 15 -6-15 -15-6 15-6z" opacity=".85"/>
+    <circle cx="780" cy="368" r="5" opacity=".8"/>
+    <circle cx="948" cy="290" r="4" opacity=".7"/>
+    <circle cx="1040" cy="322" r="4" opacity=".7"/>
+  </g>
+
+  <!-- floating spirit orbs -->
+  <g>
+    <circle cx="420" cy="330" r="34" fill="#7ef0ff" opacity=".16" filter="url(#ww-soft)"/>
+    <circle cx="420" cy="330" r="16" fill="#b9f7ff" opacity=".9"/>
+    <circle cx="560" cy="220" r="26" fill="#ff8fc7" opacity=".18" filter="url(#ww-soft)"/>
+    <circle cx="560" cy="220" r="11" fill="#ffc3e2" opacity=".9"/>
+    <circle cx="950" cy="420" r="22" fill="#ffd166" opacity=".2" filter="url(#ww-soft)"/>
+    <circle cx="950" cy="420" r="9" fill="#ffe9a8" opacity=".9"/>
+  </g>
+
+  <!-- hills -->
+  <path d="M0 742 C 240 690 430 726 700 752 C 980 778 1240 728 1600 764 L1600 900 L0 900 Z" fill="#1c0f3a" opacity=".85"/>
+  <path d="M0 790 C 300 742 560 780 800 792 C 1080 806 1320 770 1600 800 L1600 900 L0 900 Z" fill="url(#ww-hill)"/>
+
+  <!-- sitting dog -->
+  <g>
+    <ellipse cx="760" cy="808" rx="150" ry="20" fill="#0a0518" opacity=".55"/>
+    <!-- tail -->
+    <path d="M852 720 C 930 706 948 640 920 600" fill="none" stroke="#fff4e6" stroke-width="30" stroke-linecap="round"/>
+    <path d="M920 600 C 912 588 900 586 892 594" fill="none" stroke="#ff8fc7" stroke-width="30" stroke-linecap="round"/>
+    <!-- body -->
+    <ellipse cx="760" cy="722" rx="112" ry="96" fill="#fff4e6"/>
+    <ellipse cx="760" cy="752" rx="62" ry="56" fill="#ffe9f3"/>
+    <!-- front paws -->
+    <ellipse cx="706" cy="800" rx="36" ry="20" fill="#fff4e6"/>
+    <ellipse cx="814" cy="800" rx="36" ry="20" fill="#fff4e6"/>
+    <!-- ears -->
+    <ellipse cx="676" cy="590" rx="34" ry="74" transform="rotate(20 676 590)" fill="#c97aa8"/>
+    <ellipse cx="844" cy="590" rx="34" ry="74" transform="rotate(-20 844 590)" fill="#c97aa8"/>
+    <ellipse cx="682" cy="600" rx="16" ry="48" transform="rotate(20 682 600)" fill="#ff9fd1" opacity=".55"/>
+    <ellipse cx="838" cy="600" rx="16" ry="48" transform="rotate(-20 838 600)" fill="#ff9fd1" opacity=".55"/>
+    <!-- head -->
+    <circle cx="760" cy="588" r="92" fill="#fff4e6"/>
+    <!-- magical girl bow -->
+    <path d="M760 512 L700 476 L704 548 Z" fill="#ff6fb5"/>
+    <path d="M760 512 L820 476 L816 548 Z" fill="#ff6fb5"/>
+    <path d="M760 512 L714 498 L718 532 Z" fill="#ff9fd1" opacity=".7"/>
+    <path d="M760 512 L806 498 L802 532 Z" fill="#ff9fd1" opacity=".7"/>
+    <circle cx="760" cy="512" r="17" fill="#ffd166"/>
+    <!-- muzzle -->
+    <ellipse cx="760" cy="626" rx="44" ry="34" fill="#ffe9f3"/>
+    <!-- nose -->
+    <ellipse cx="760" cy="612" rx="15" ry="11" fill="#3a1c66"/>
+    <path d="M760 622 L760 638 M760 638 C 750 648 742 646 738 640 M760 638 C 770 648 778 646 782 640" fill="none" stroke="#3a1c66" stroke-width="5" stroke-linecap="round"/>
+    <!-- eyes -->
+    <circle cx="720" cy="582" r="11" fill="#3a1c66"/>
+    <circle cx="800" cy="582" r="11" fill="#3a1c66"/>
+    <circle cx="724" cy="578" r="4" fill="#fff4e6"/>
+    <circle cx="804" cy="578" r="4" fill="#fff4e6"/>
+    <!-- blush -->
+    <ellipse cx="688" cy="616" rx="18" ry="10" fill="#ff8fc7" opacity=".55"/>
+    <ellipse cx="832" cy="616" rx="18" ry="10" fill="#ff8fc7" opacity=".55"/>
+    <!-- collar -->
+    <path d="M700 678 C 735 696 785 696 820 678" fill="none" stroke="#ff6fb5" stroke-width="16" stroke-linecap="round"/>
+    <path d="M760 696 l9 20 22 3 -16 15 4 22 -19-11 -19 11 4-22 -16-15 22-3z" fill="#ffd166"/>
+  </g>
+
+  <!-- wand resting beside the dog -->
+  <g transform="rotate(-24 610 760)">
+    <rect x="596" y="640" width="14" height="190" rx="7" fill="url(#ww-wand)"/>
+    <path d="M603 602 l13 30 33 4 -24 22 6 33 -28-17 -28 17 6-33 -24-22 33-4z" fill="#ffe9a8" stroke="#ff8fc7" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="603" cy="640" r="46" fill="#ffe9a8" opacity=".28" filter="url(#ww-soft-sm)"/>
+  </g>
+</svg>

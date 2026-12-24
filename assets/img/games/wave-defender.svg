@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Illustration: a turret firing up at descending enemy ships above a neon perspective grid, with expanding wave rings around a crosshair">
+  <defs>
+    <linearGradient id="wd-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#050812"/>
+      <stop offset=".58" stop-color="#0d1830"/>
+      <stop offset="1" stop-color="#1b2444"/>
+    </linearGradient>
+    <radialGradient id="wd-sun" cx=".5" cy="1" r=".75">
+      <stop offset="0" stop-color="#ffd166"/>
+      <stop offset=".4" stop-color="#ff7a3d"/>
+      <stop offset="1" stop-color="#ff3d5a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wd-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#241a3a"/>
+      <stop offset="1" stop-color="#080b16"/>
+    </linearGradient>
+    <linearGradient id="wd-muzzle" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ffd166" stop-opacity=".0"/>
+      <stop offset=".5" stop-color="#ffd166" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#fff4e6" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="wd-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="wd-glow-sm" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <radialGradient id="wd-vignette" cx=".5" cy=".45" r=".75">
+      <stop offset=".55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".55"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#wd-sky)"/>
+
+  <!-- stars -->
+  <g fill="#cfe3ff">
+    <circle cx="140" cy="90" r="2.5" opacity=".7"/>
+    <circle cx="330" cy="150" r="2" opacity=".5"/>
+    <circle cx="510" cy="70" r="3" opacity=".75"/>
+    <circle cx="700" cy="150" r="2" opacity=".45"/>
+    <circle cx="980" cy="90" r="2.5" opacity=".65"/>
+    <circle cx="1180" cy="170" r="2" opacity=".5"/>
+    <circle cx="1370" cy="80" r="3" opacity=".7"/>
+    <circle cx="1500" cy="210" r="2" opacity=".5"/>
+    <circle cx="230" cy="250" r="2" opacity=".4"/>
+    <circle cx="1440" cy="330" r="2" opacity=".4"/>
+  </g>
+
+  <!-- horizon glow -->
+  <ellipse cx="800" cy="560" rx="640" ry="230" fill="url(#wd-sun)"/>
+  <path d="M0 560 H1600 V600 H0 Z" fill="#ff7a3d" opacity=".12"/>
+
+  <!-- expanding wave rings -->
+  <g fill="none" stroke-linecap="round">
+    <circle cx="800" cy="560" r="250" stroke="#ff7a3d" stroke-opacity=".42" stroke-width="10" stroke-dasharray="180 90"/>
+    <circle cx="800" cy="560" r="380" stroke="#ff3d5a" stroke-opacity=".26" stroke-width="8" stroke-dasharray="260 150"/>
+    <circle cx="800" cy="560" r="520" stroke="#ffd166" stroke-opacity=".14" stroke-width="6" stroke-dasharray="120 210"/>
+  </g>
+
+  <!-- perspective floor -->
+  <path d="M0 562 H1600 V900 H0 Z" fill="url(#wd-floor)"/>
+  <g stroke="#ff9a5c" stroke-opacity=".38" stroke-width="2">
+    <line x1="800" y1="562" x2="-520" y2="900"/>
+    <line x1="800" y1="562" x2="-140" y2="900"/>
+    <line x1="800" y1="562" x2="180" y2="900"/>
+    <line x1="800" y1="562" x2="470" y2="900"/>
+    <line x1="800" y1="562" x2="700" y2="900"/>
+    <line x1="800" y1="562" x2="900" y2="900"/>
+    <line x1="800" y1="562" x2="1130" y2="900"/>
+    <line x1="800" y1="562" x2="1420" y2="900"/>
+    <line x1="800" y1="562" x2="1740" y2="900"/>
+    <line x1="800" y1="562" x2="2120" y2="900"/>
+  </g>
+  <g stroke="#ff9a5c" stroke-opacity=".34" stroke-width="2" fill="none">
+    <line x1="0" y1="578" x2="1600" y2="578"/>
+    <line x1="0" y1="598" x2="1600" y2="598"/>
+    <line x1="0" y1="626" x2="1600" y2="626"/>
+    <line x1="0" y1="664" x2="1600" y2="664"/>
+    <line x1="0" y1="716" x2="1600" y2="716"/>
+    <line x1="0" y1="786" x2="1600" y2="786"/>
+    <line x1="0" y1="878" x2="1600" y2="878"/>
+  </g>
+  <line x1="0" y1="562" x2="1600" y2="562" stroke="#ffb07a" stroke-opacity=".8" stroke-width="3"/>
+
+  <!-- enemy ships -->
+  <g fill="#0a1022" stroke="#ff5d7a" stroke-width="4" stroke-linejoin="round">
+    <g transform="translate(520 240)">
+      <path d="M0 -34 L30 22 L0 10 L-30 22 Z"/>
+      <circle cx="0" cy="4" r="5" fill="#ff5d7a" stroke="none"/>
+    </g>
+    <g transform="translate(680 180) scale(.85)">
+      <path d="M0 -34 L30 22 L0 10 L-30 22 Z"/>
+      <circle cx="0" cy="4" r="5" fill="#ff5d7a" stroke="none"/>
+    </g>
+    <g transform="translate(820 140) scale(.7)">
+      <path d="M0 -34 L30 22 L0 10 L-30 22 Z"/>
+      <circle cx="0" cy="4" r="5" fill="#ff5d7a" stroke="none"/>
+    </g>
+    <g transform="translate(960 190) scale(.85)">
+      <path d="M0 -34 L30 22 L0 10 L-30 22 Z"/>
+      <circle cx="0" cy="4" r="5" fill="#ff5d7a" stroke="none"/>
+    </g>
+    <g transform="translate(1100 250)">
+      <path d="M0 -34 L30 22 L0 10 L-30 22 Z"/>
+      <circle cx="0" cy="4" r="5" fill="#ff5d7a" stroke="none"/>
+    </g>
+  </g>
+
+  <!-- crosshair -->
+  <g transform="translate(800 350)" fill="none" stroke="#7ef0ff" stroke-width="4">
+    <circle r="58" stroke-opacity=".9"/>
+    <circle r="72" stroke-opacity=".3" stroke-dasharray="8 14"/>
+    <line x1="-98" y1="0" x2="-38" y2="0"/>
+    <line x1="38" y1="0" x2="98" y2="0"/>
+    <line x1="0" y1="-98" x2="0" y2="-38"/>
+    <line x1="0" y1="38" x2="0" y2="98"/>
+    <circle r="6" fill="#7ef0ff" stroke="none"/>
+  </g>
+
+  <!-- tracer beam -->
+  <path d="M800 690 L800 420" stroke="url(#wd-muzzle)" stroke-width="18" stroke-linecap="round" filter="url(#wd-glow-sm)"/>
+  <path d="M800 690 L800 420" stroke="#fff4e6" stroke-opacity=".85" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- turret -->
+  <g>
+    <ellipse cx="800" cy="838" rx="200" ry="26" fill="#000" opacity=".5"/>
+    <path d="M712 836 L742 726 H858 L888 836 Z" fill="#0b1226" stroke="#ffb07a" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M758 726 L758 664 H842 L842 726 Z" fill="#101a36" stroke="#ffb07a" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="778" y="560" width="44" height="110" rx="8" fill="#0b1226" stroke="#ffb07a" stroke-width="4"/>
+    <rect x="770" y="540" width="60" height="26" rx="8" fill="#101a36" stroke="#ffb07a" stroke-width="4"/>
+    <circle cx="800" cy="776" r="22" fill="#7ef0ff" opacity=".85"/>
+    <circle cx="800" cy="776" r="40" fill="#7ef0ff" opacity=".25" filter="url(#wd-glow-sm)"/>
+    <path d="M746 796 H854" stroke="#ffb07a" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="760" cy="812" r="5" fill="#ffd166"/>
+    <circle cx="800" cy="812" r="5" fill="#7ef0ff"/>
+    <circle cx="840" cy="812" r="5" fill="#ff5d7a"/>
+  </g>
+
+  <!-- muzzle flash -->
+  <g transform="translate(800 520)">
+    <circle r="34" fill="#ffd166" opacity=".55" filter="url(#wd-glow)"/>
+    <path d="M0 -30 L8 -8 L30 0 L8 8 L0 30 L-8 8 L-30 0 L-8 -8 Z" fill="#fff4e6"/>
+  </g>
+
+  <rect width="1600" height="900" fill="url(#wd-vignette)"/>
+</svg>
